@@ -32,4 +32,10 @@ npm install @expo/fonts_quicksand
 Axios
 https://www.npmjs.com/package/axios
 
+**Documentación de API**
 
+Oxford Dictionary API
+https://developer.oxforddictionaries.com/
+
+GIPHY API
+https://developers.giphy.com/
